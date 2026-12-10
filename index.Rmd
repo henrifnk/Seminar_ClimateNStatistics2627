@@ -1,6 +1,6 @@
 ---
 title: "Statistical Methods in Climate Change"
-author: "Henri Funk, Helmut Küchenhoff"
+author: "Henri Funk, Alexander Bauer, Helmut Küchenhoff"
 date: "`r Sys.Date()`"
 bibliography:
   - bib/01-compound-hot-dry.bib
