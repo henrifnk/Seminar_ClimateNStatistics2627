@@ -1,0 +1,74 @@
+---
+title: "Statistical Methods in Climate Change"
+author: "Henri Funk, Helmut Küchenhoff"
+date: "`r Sys.Date()`"
+bibliography:
+  - bib/01-compound-hot-dry.bib
+  - bib/02-crop-yield-tails.bib
+  - bib/03-highway-air-quality.bib
+  - bib/04-climate-migration.bib
+  - bib/05-diet-causality.bib
+  - bib/06-crop-diversity.bib
+  - packages.bib
+biblio-style: apalike
+link-citations: true
+colorlinks: true
+lot: false
+lof: false
+site: bookdown::bookdown_site
+description: A seminar about statistical methods in climate research in winter 2026/27.
+graphics: yes
+documentclass: krantz
+---
+
+```{r setup, include=FALSE}
+options(
+  htmltools.dir.version = FALSE, formatR.indent = 2, width = 55, digits = 4,
+  knitr.duplicate.label = "allow"
+)
+output <- knitr::opts_knit$get("rmarkdown.pandoc.to")
+is.html = !is.null(output) && output == "html"
+```
+
+# Preface {-}
+
+*Author: Henri Funk*
+
+```{r cover, cache=FALSE, out.width="75%", fig.align="center", echo=FALSE, eval = TRUE}
+knitr::include_graphics('cover.jpg')
+```
+
+Climate change reaches far beyond rising temperatures. It shapes the extremes
+that strike agriculture and ecosystems, the air we breathe in our cities, and the
+food systems that feed us. Quantifying these effects calls for careful statistical
+reasoning: from tail models and machine learning for extremes, to causal designs
+for policy evaluation, to meta-analyses and remote sensing at continental scale.
+
+This book presents and discusses current statistical analyses from climate
+change-related scientific studies. It is organised around three focal points:
+
+- **Climate Extremes**
+- **Urban Areas and Traffic**
+- **Nutrition and Food Systems**
+
+In each chapter, a student engages with the scientific literature on one topic,
+presents its statistical methodology and, where possible, replicates or extends
+results from the literature. The seminar was connected to the LMU Sustainability
+Week in November 2026.
+
+This book is the outcome of the seminar "Statistical Methods in Climate Change" which took place in
+winter 2026/27 at the Department of Statistics, LMU Munich.
+
+![Creative Commons License](by-nc-sa.png)
+
+This book is licensed under the [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-nc-sa/4.0/).
+
+\mainmatter
+
+## Technical Setup {-}
+
+The book chapters are written in the Markdown language.
+To combine R-code and Markdown, we used rmarkdown.
+The book was compiled with the bookdown package.
+We collaborated using git and github.
+For details, head over to the [book's repository](https://github.com/henrifnk/Seminar_ClimateNStatistics2627).

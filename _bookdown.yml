@@ -1,0 +1,25 @@
+book_filename: book
+repo: https://github.com/henrifnk/Seminar_ClimateNStatistics2627/
+output_dir: _book
+rmd_files: [
+  index.Rmd,
+  part1-extremes.Rmd,
+  01-compound-hot-dry.Rmd,
+  02-crop-yield-tails.Rmd,
+  part2-urban.Rmd,
+  03-highway-air-quality.Rmd,
+  04-climate-migration.Rmd,
+  part3-nutrition.Rmd,
+  05-diet-causality.Rmd,
+  06-crop-diversity.Rmd,
+  99-references.Rmd
+]
+clean: [packages.bib, bookdown.bbl]
+delete_merged_file: true
+language:
+  label:
+    fig: "FIGURE "
+    tab: "TABLE "
+  ui:
+    edit: "Edit"
+    chapter_name: "Chapter "

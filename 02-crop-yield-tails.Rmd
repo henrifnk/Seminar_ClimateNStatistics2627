@@ -1,0 +1,31 @@
+---
+output:
+  pdf_document: default
+  html_document: default
+---
+
+```{r message=FALSE, warning=FALSE, include=FALSE}
+library(bookdown)
+library(svglite)
+library(kableExtra)
+```
+
+# Extreme Quantile Regression Neural Networks versus Classical Tail Models for the Conditional Lower Tail of European Crop Yields {#eqrncrops}
+
+*Author: Michael*
+
+*Supervisor: *
+
+*Degree: Bachelor/Master*
+
+## Abstract
+
+## Introduction
+
+## Methods
+
+## Results
+
+## Discussion
+
+## Conclusion
